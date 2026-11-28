@@ -1,7 +1,9 @@
 {
-  "name": "react-example",
+  "name": "citrus-season-3d-gallery",
   "private": true,
   "version": "0.0.0",
+  "license": "MIT",
+  "author": "Kishan Sah (https://www.linkedin.com/in/kishan-sah-b97a73315/)",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",

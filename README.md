@@ -9,6 +9,7 @@
 [![Vite](https://img.shields.io/badge/Vite_8-646CFF?style=for-the-badge&logo=vite&logoColor=FFD62E)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Motion](https://img.shields.io/badge/Motion-F08?style=for-the-badge&logo=framer&logoColor=white)](https://motion.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 <br />
 
@@ -142,6 +143,22 @@ The optimized static production bundle will be generated in the `dist/` director
 - **Zero Secrets in Client**: The client application contains no hardcoded credentials or private tokens.
 - **Sanitized Presentation**: Clean React JSX rendering guarantees safe DOM construction without risky raw HTML injection.
 - **Accessibility & Motion Preferences**: Automatically detects system `prefers-reduced-motion` settings to replace continuous camera glides with instant, accessible focus changes.
+
+---
+
+## 👨‍💻 Author & Founder
+
+**Kishan Sah**  
+*Author & Founder*  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kishan-sah-b97a73315/)
+
+---
+
+## 📄 License & Copyright
+
+**Copyright © 2026 Kishan Sah. All rights reserved.**
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for full details. Any use, reproduction, or distribution of this software must retain the original copyright notice and license terms attributed to **Kishan Sah**.
 
 ---
 
